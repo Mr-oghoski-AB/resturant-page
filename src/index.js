@@ -1,7 +1,14 @@
 import "./style.css";
-// import homeImage from "./assets/home_dish.jpg";
+import {home} from "./home.js"
 
 console.log('working');
-// const imageHolder = document.querySelector('#container nth-child(2)')
-   
+
+
+ const contentDiv = document.querySelector("#content");
+ console.log(contentDiv)
+
+contentDiv.append(
+    home.firstChild,
+    home.secondChild
+)
 
