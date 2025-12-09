@@ -1,5 +1,6 @@
 import "./style.css";
-import {home} from "./home.js"
+import {home} from "./home.js";
+import { menu } from "./menu.js";
 
 console.log('working');
 

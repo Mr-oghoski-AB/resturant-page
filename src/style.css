@@ -55,12 +55,13 @@ button:hover{
   width: 50%;
   justify-self: center;
   align-self: center;
+    background-color: #c9b59c;
+     background-color: #d9cfc7;
 }
 
 #content > :first-child {
   display: flex;
   flex-direction: column;
-  background-color: #c9b59c;
   padding: 40px;
   height: 100%;
   gap: 10px;
