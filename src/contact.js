@@ -15,3 +15,7 @@ const contact = (function () {
     container
   }
 })();
+
+export {
+    contact
+}
