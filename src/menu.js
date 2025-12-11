@@ -25,6 +25,8 @@ const menu = (function(){
 
    )
 
+   menuOrder.classList.add('menuOrder')
+
    return {
     headEle,
     menuOrder
