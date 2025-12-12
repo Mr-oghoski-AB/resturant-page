@@ -1,7 +1,6 @@
 import homeImgJpg from "./assets/home_dish.jpg";
 
 const home = (function () {
-
   const firstChild = document.createElement("div");
   const secondChild = document.createElement("div");
   const headText = document.createElement("h2");
@@ -19,7 +18,6 @@ const home = (function () {
   firstChild.append(headText, line, smallTextOne, smallTexttwo);
 
   secondChild.append(homeImg);
-
 
   return {
     firstChild,

@@ -45,6 +45,8 @@ button {
 
 button:hover {
   background-color: #efe9e3;
+  transform: translateY(-10px) scale(1.05);
+  transition: transform 0.3s ease;
 }
 #content {
   display: grid;
@@ -58,6 +60,7 @@ button:hover {
   background-color: #c9b59c;
   background-color: #d9cfc7;
   border-radius: 20px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
 }
 
 .menu {
@@ -74,14 +77,15 @@ button:hover {
   align-self: center;
   background-color: #c9b59c;
   background-color: #d9cfc7;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
 }
 
-.menuOrder{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: end;
-    gap: 20px;
+.menuOrder {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
 }
 .contact {
   display: flex;
@@ -97,6 +101,7 @@ button:hover {
   align-self: center;
   background-color: #c9b59c;
   background-color: #d9cfc7;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
 }
 
 #content > :first-child {
